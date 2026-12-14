@@ -39,7 +39,7 @@ Your decks stay on your device. There are no accounts, no backend, no analytics,
 
 The app is live as a PWA:
 
-> **[https://theotherjeff.site/flashcard_library/](https://theotherjeff.site/flashcard_library/)**
+> **[https://portfolio.theotherjeff.site/flashcard_library/](https://portfolio.theotherjeff.site/flashcard_library/)**
 
 Install it from your browser for an app-like experience on mobile.
 
